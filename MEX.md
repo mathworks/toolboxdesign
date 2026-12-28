@@ -338,4 +338,4 @@ end
 ---
 [![CC-BY-4.0](images/cc-by-40.png)](https://creativecommons.org/licenses/by/4.0/)
 
-Copyright &copy; 2025, The MathWorks, Inc.
+Copyright &copy; 2026, The MathWorks, Inc.
